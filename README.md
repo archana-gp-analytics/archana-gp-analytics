@@ -28,17 +28,21 @@ I'm a BCA graduate in Artificial Intelligence with Python, currently developing 
 
 ## 📂 Featured Projects
 
-### 01. HR Data Analysis
-
+### 📊 01. HR Data Analysis
 **Tool:** Microsoft Excel
 
-Analyzing HR-related data to explore employee information, identify patterns and generate meaningful insights.
+Analyzing HR data to explore employee information and generate meaningful insights.
 
-### 02. Manufacturing Data Analysis
+🔗 [View HR Analysis Project](https://github.com/archana-gp-analytics/HR-Analysis-Excel)
 
+### 🏭 02. Manufacturing Data Analysis
 **Tool:** Microsoft Excel
 
-Exploring manufacturing data to understand production performance, analyze trends and present useful insights.
+Analyzing manufacturing data to understand production performance and identify trends.
+
+🔗 [View Manufacturing Analysis Project](https://github.com/archana-gp-analytics/Manufacturing-Analysis-Excel)
+
+
 
 ## 🎯 Career Objective
 
