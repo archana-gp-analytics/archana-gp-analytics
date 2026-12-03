@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Hi, I'm Archana GP
 
-<!--
-**archana-gp-analytics/archana-gp-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💙 Aspiring Data Analyst | Excel | SQL | Python | Power BI
 
-Here are some ideas to get you started:
+\<p align="center">   \<img src="[https://img.shields.io/badge/Data%20Analytics-0B1F3A?style=for-the-badge&logo=googleanalytics&logoColor=60A5FA](https://img.shields.io/badge/Data%20Analytics-0B1F3A?style=for-the-badge\&logo=googleanalytics\&logoColor=60A5FA)"/>   \<img src="[https://img.shields.io/badge/Microsoft%20Excel-14243B?style=for-the-badge&logo=microsoftexcel&logoColor=60A5FA](https://img.shields.io/badge/Microsoft%20Excel-14243B?style=for-the-badge\&logo=microsoftexcel\&logoColor=60A5FA)"/>   \<img src="[https://img.shields.io/badge/SQL-1E3A5F?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-1E3A5F?style=for-the-badge\&logo=postgresql\&logoColor=white)"/> \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌐 About Me
+
+I'm a BCA graduate in Artificial Intelligence with Python, currently developing my skills in Data Analytics.
+
+- 🎓 BCA – Artificial Intelligence with Python
+- 📊 Interested in Data Analytics and Business Intelligence
+- 💻 Building practical projects using Microsoft Excel
+- 🔍 Interested in data exploration, problem-solving and visualization
+- 🚀 Aspiring to grow as a Data Analyst
+
+## 🛠️ Technical Skills
+
+| Category      | Skills                                  |
+| ------------- | --------------------------------------- |
+| Spreadsheet   | Microsoft Excel                         |
+| Database      | SQL                                     |
+| Programming   | Python                                  |
+| Visualization | Power BI                                |
+| Analytics     | Data Cleaning, Data Analysis, Reporting |
+
+## 📂 Featured Projects
+
+### 01. HR Data Analysis
+
+**Tool:** Microsoft Excel
+
+Analyzing HR-related data to explore employee information, identify patterns and generate meaningful insights.
+
+### 02. Manufacturing Data Analysis
+
+**Tool:** Microsoft Excel
+
+Exploring manufacturing data to understand production performance, analyze trends and present useful insights.
+
+## 🎯 Career Objective
+
+To begin my career as a Data Analyst, apply my analytical skills to real-world problems, and continuously develop my technical knowledge.
+
+---
+
+\<p align="center">   \<b>✨ Learn • Analyze • Visualize • Grow ✨\</b> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Thank%20You%20for%20Visiting-14243B?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Thank%20You%20for%20Visiting-14243B?style=for-the-badge\&logoColor=white)"/> \</p>
