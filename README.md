@@ -1,3 +1,15 @@
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=archana-gp-analytics&show_icons=true&theme=tokyonight&bg_color=0B1220&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1" width="90%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archana-gp-analytics&layout=compact&theme=tokyonight&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1" width="90%"/>
+</p>
+
 # 👋 Hi, I'm Archana GP
 
 ### 💙 Aspiring Data Analyst | Excel | SQL | Python | Power BI
